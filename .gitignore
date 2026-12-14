@@ -1,0 +1,41 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Raw datasets
+data/raw/
+
+# Processed data
+data/processed/*
+!data/processed/transferiq_dataset_v2.csv
+
+# Model outputs: ignore everything by default
+models/*
+
+# Keep final V2 outputs
+!models/transferiq_v2_model_a_test_predictions.csv
+!models/transferiq_v2_model_comparison.csv
+!models/transferiq_v2_segment_evaluation.csv
+!models/transferiq_v2_persistence_comparison.csv
+!models/transferiq_v2_model_a_metadata.json
+!models/transferiq_v2_model_b_metadata.json
+!models/transferiq_v2_model_b_test_predictions.csv
+
+# Databases
+*.sqlite
+*.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
