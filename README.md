@@ -175,6 +175,10 @@ TransferIQ/
 │   ├── transferiq_v2_model_comparison.csv
 │   ├── transferiq_v2_persistence_comparison.csv
 │   └── transferiq_v2_segment_evaluation.csv
+├── screenshots/
+│   ├── overview.png
+│   ├── player_explorer.png
+│   └── undervalued_discovery.png
 │
 ├── src/
 │   ├── audit_dataset_v2.py
