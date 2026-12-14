@@ -23,6 +23,17 @@ The project includes:
 - An interactive Streamlit dashboard.
 - Player comparison and undervalued-player discovery tools.
 
+## Dashboard Preview
+
+### Overview
+![TransferIQ Overview](screenshots/overview.png)
+
+### Player Explorer
+![Player Explorer](screenshots/player_explorer.png)
+
+### Undervalued Player Discovery
+![Undervalued Player Discovery](screenshots/undervalued_discovery.png)
+
 ## Leagues Covered
 
 The model focuses on five major European domestic leagues:
@@ -191,7 +202,7 @@ TransferIQ/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/heesbani07/TransferIQ.git
 cd TransferIQ
 ```
 
